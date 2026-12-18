@@ -51,4 +51,4 @@ Matplotlib was used to create bar charts, line graphs, and pie charts to represe
 The Jupyter Notebook contains the complete Python implementation, analysis, tabular results, and visualizations.
 
 ---
-**Author:** Mahalakshmi Balimelu
+
